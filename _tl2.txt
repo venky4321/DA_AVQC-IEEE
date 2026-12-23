@@ -1,0 +1,22 @@
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+python.exe                    9712 Console                    7        120 K
+python.exe                   23496 Console                    7      9,772 K
+python.exe                   22016 Console                    7   1,07,216 K
+python.exe                   13436 Console                    7     14,608 K
+python.exe                   23436 Console                    7   3,75,912 K
+python.exe                   10148 Console                    7   3,40,164 K
+python.exe                   11688 Console                    7   3,46,224 K
+python.exe                   12668 Console                    7   3,56,672 K
+python.exe                   22212 Console                    7   3,58,000 K
+python.exe                   13952 Console                    7   3,65,596 K
+python.exe                   29152 Console                    7   3,65,912 K
+python.exe                   21092 Console                    7   3,70,336 K
+python.exe                   26832 Console                    7   3,65,240 K
+python.exe                   16104 Console                    7   1,61,448 K
+python.exe                   11232 Console                    7   3,71,168 K
+python.exe                   13328 Console                    7   3,81,784 K
+python.exe                   12964 Console                    7   3,61,436 K
+python.exe                    3564 Console                    7   3,39,184 K
+python.exe                    4184 Console                    7   3,59,648 K

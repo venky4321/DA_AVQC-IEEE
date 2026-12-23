@@ -1,0 +1,34 @@
+{
+  "qubits": 6,
+  "layers": 3,
+  "trainable_parameters": 54,
+  "feature_map": "RY angle embedding, features scaled to [0, pi] (signed log1p -> StandardScaler -> PCA-6 -> min-max on the pool)",
+  "ansatz": "StronglyEntanglingLayers (Rot + CNOT ring, range (l mod (n-1)) + 1)",
+  "readout": "p1 = sigmoid(3 (<Z0> + b))",
+  "initial_training": {"optimizer": "Adam", "epochs": 45, "learning_rate": 0.08, "minibatch": 32, "pool": 1200},
+  "stream": {"batches": 12, "batch_size": 120, "data_drift_batch": 4, "noise_drift_batch": 8},
+  "noise": {"p_base": 0.01, "p_drift": 0.12, "gamma": 0.5, "n_exp": 6, "model": "clip((1-2 gamma p)(1-4p/3)^n <Z0> + N(0,(4p)^2), -1, 1)"},
+  "adaptation": {"layers_m": 2, "epochs_per_cycle": 12, "max_cycles": 2, "adaptation_split": 60, "minibatch": 20, "selector": "FI-Select (per-sample empirical Fisher trace)"},
+  "recovery_tolerance_eps": 0.05,
+  "eps_sweep": [0.01, 0.02, 0.03, 0.05, 0.08, 0.10],
+  "delta_d_ks": 0.15,
+  "delta_n": 0.08,
+  "delta_n_side_by_side": 0.05,
+  "probe_inputs": 40,
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "validation_split_for_a_star": 240,
+  "drift_construction": {
+    "data_drift": "for t >= 4: x -> pi*1 - x componentwise (angle space), y unchanged; changes P(x) and P(y|x), preserves P(y)",
+    "noise_drift": "p_t = 0.01 for t < 8, 0.12 for t >= 8; (x, y) unchanged",
+    "posterior_only": "for t >= 4: x unchanged, y -> 1 - y where x_2 < 70th percentile of x_2 in the pool; P(x) preserved",
+    "batch_sampling": "120 flows drawn at random from the balanced stream source, no per-batch stratification"
+  },
+  "update_rules_after_adaptation": {
+    "probe_reference": "recomputed from the adapted parameters (40 noiseless evaluations)",
+    "delta_n": "fixed within a stream; re-calibrated per device profile (q99 of >= 100 known-good runs), never after adaptation",
+    "ks_reference_and_delta_d": "fixed (training pool, 0.15)",
+    "a_star": "fixed (validation split at p_base)",
+    "decision_threshold": "0.5 by default; variant (b): 99th percentile of benign scores on the non-adaptation half of the labelled batch, re-set after every adaptation"
+  },
+  "classical_baselines": {"learner": "SGDClassifier(log_loss, constant eta0=0.08, alpha=1e-4)", "adwin_delta": 0.002, "adwin_check_every": 32, "ddm_level": 3, "page_hinkley": {"threshold": 50, "delta": 0.005}}
+}

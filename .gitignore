@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Downloaded datasets (fetched by download_data.py; licensed by their providers)
+data/*.csv
+data/*.txt
+
+# LaTeX build products
+manuscript/*.log
+manuscript/*.aux
+manuscript/*.out
+manuscript/_*
+
+# Internal tools used to convert the earlier PDF (not part of the release)
+revision/
+
+# Scratch files of the manuscript-editing tools
+_*.txt
+_*.log
+_guitest.py
+revision/ms_png/
+revision/*.pdf
+revision/*.png
+revision/tables_dump/
+revision/_*.txt

@@ -1,0 +1,10 @@
+# Exact versions used for the replication results (Python 3.12.10, Windows 11, x86-64).
+numpy==2.5.5
+scipy==1.18.1
+pandas==2.3.3
+scikit-learn==1.10.0
+torch==2.15.0
+matplotlib==3.11.2
+requests==2.34.2
+qiskit==2.6.3
+qiskit-aer==0.18.4

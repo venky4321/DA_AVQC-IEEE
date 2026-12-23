@@ -1,0 +1,49 @@
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+python.exe                    9712 Console                    7        120 K
+python.exe                   23496 Console                    7      9,704 K
+python.exe                   22016 Console                    7   1,06,616 K
+python.exe                   13436 Console                    7     14,596 K
+python.exe                   23436 Console                    7   3,76,604 K
+python.exe                   10148 Console                    7   3,40,480 K
+python.exe                   11688 Console                    7   3,46,640 K
+python.exe                   12668 Console                    7   3,57,128 K
+python.exe                   22212 Console                    7   3,58,928 K
+python.exe                   13952 Console                    7   3,65,788 K
+python.exe                   29152 Console                    7   3,66,660 K
+python.exe                   21092 Console                    7   3,70,872 K
+python.exe                   26832 Console                    7   3,65,476 K
+python.exe                   16104 Console                    7   1,61,556 K
+python.exe                   11232 Console                    7   3,72,600 K
+python.exe                   13328 Console                    7   3,81,612 K
+python.exe                   12964 Console                    7   3,60,804 K
+python.exe                    3564 Console                    7   3,36,696 K
+python.exe                    4184 Console                    7   3,61,392 K
+ Volume in drive C has no label.
+ Volume Serial Number is 4A03-AEE7
+
+ Directory of C:\Users\RAMKYDI\Downloads\IEEE\results\raw
+
+20-12-2026  16:58    <DIR>          .
+20-12-2026  16:46    <DIR>          ..
+20-12-2026  16:55           327,010 principal_NSL-KDD_s0.json
+20-12-2026  16:57           326,497 principal_NSL-KDD_s1.json
+20-12-2026  16:56           329,208 principal_NSL-KDD_s2.json
+20-12-2026  16:55           327,074 principal_NSL-KDD_s3.json
+20-12-2026  16:55           325,815 principal_NSL-KDD_s4.json
+20-12-2026  16:55           329,332 principal_NSL-KDD_s5.json
+20-12-2026  16:54           329,207 principal_NSL-KDD_s6.json
+20-12-2026  16:56           327,686 principal_NSL-KDD_s7.json
+20-12-2026  16:56           329,262 principal_NSL-KDD_s8.json
+20-12-2026  16:56           329,139 principal_NSL-KDD_s9.json
+20-12-2026  16:40           325,616 principal_UNSW-NB15_s0.json
+20-12-2026  16:55           326,666 principal_UNSW-NB15_s1.json
+20-12-2026  16:55           324,503 principal_UNSW-NB15_s2.json
+20-12-2026  16:55           326,833 principal_UNSW-NB15_s3.json
+20-12-2026  16:56           326,929 principal_UNSW-NB15_s4.json
+20-12-2026  16:55           325,149 principal_UNSW-NB15_s5.json
+20-12-2026  16:58             7,620 real_kddtest_s0.json
+              17 File(s)      5,243,546 bytes
+               2 Dir(s)  125,024,894,976 bytes free
+16:59
